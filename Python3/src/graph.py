@@ -200,7 +200,6 @@ class GridGraph:
                 continue
             
             # For diagonal moves, check that adjacent cells are also free
-            # This prevents cutting through corners
             if di != 0 and dj != 0:  # It's a diagonal move
                 # Check the two adjacent cells
                 adj1_in_bounds = self.is_cell_in_bounds(i + di, j)
@@ -213,4 +212,5 @@ class GridGraph:
             
             nbrs.append(Cell(ni, nj))
         
+
         return nbrs
